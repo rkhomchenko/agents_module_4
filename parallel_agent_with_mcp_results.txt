@@ -1,0 +1,1415 @@
+🔌 Підготовка до підключення MCP Sequential Thinking сервера...
+📊 Запуск з MCP Sequential Thinking...
+
+
+================================================================================
+🚀 ADVANCED CREWAI: Паралельний пошук + MCP Sequential Thinking
+================================================================================
+
+📋 Створення пошукових агентів...
+
+🔍 Тема аналізу: 'artificial intelligence breakthrough'
+🧠 MCP Sequential Thinking: Підключаємось...
+   └─ Пошук з BBC, CNN, Reuters (паралельно)
+
+✅ MCP сервер підключено! Доступно інструментів: 1
+   📋 Інструменти:
+      • sequentialthinking
+
+⚡ Запуск паралельного пошуку та аналізу...
+
+╭───────────────────────────────────── Crew Execution Started ─────────────────────────────────────╮
+│                                                                                                  │
+│  Crew Execution Started                                                                          │
+│  Name: crew                                                                                      │
+│  ID: 85e19ea2-9a89-4bdf-8a8f-f3bed3454a39                                                        │
+│  Tool Args:                                                                                      │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+└── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+    Status: Executing Task...
+    └── 🧠 Thinking...
+╭──────────────────────────────────────── 🤖 Agent Started ────────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: BBC News Researcher                                                                      │
+│                                                                                                  │
+│  Task: Використай інструмент Tavily News Search для пошуку новин про artificial intelligence     │
+│  breakthrough на сайті BBC. Пошуковий запит: "site:bbc.com artificial intelligence breakthrough  │
+│  news". Проаналізуй знайдені новини та виділи ключові факти.                                     │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+└── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+    Status: Executing Task...
+    ├── 🔧 Used Tavily News Search (1)
+    └── 🧠 Thinking...
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: BBC News Researcher                                                                      │
+│                                                                                                  │
+│  Thought: Thought: I need to search for the latest news articles about "artificial intelligence  │
+│  breakthrough" specifically on the BBC website to find relevant and recent news. I will use the  │
+│  Tavily News Search tool with the query "site:bbc.com artificial intelligence breakthrough       │
+│  news" and restrict the domain to "bbc.com" for accurate results.                                │
+│                                                                                                  │
+│  Using Tool: Tavily News Search                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "query": "artificial intelligence breakthrough news",                                         │
+│    "domains": [                                                                                  │
+│      "bbc.com"                                                                                   │
+│    ]                                                                                             │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  1. AI helped cause Hollywood strikes. Now it's in Oscar- ...                                    │
+│     Inside a soundstage once used by silent film stars Charlie Chaplin and Mabel Normand,        │
+│  Hollywood executives, actors and filmmakers sipped cocktails as they marvelled at what some     │
+│  say is the biggest breakthrough since the talkies: AI-generated video. It was only two years    │
+│  ago that actors and writers shut down Hollywood with strikes demanding protections from AI. AI  │
+│  in Hollywood is "inevitable", says Bryn Mooser, the party's host and the co-founder of          │
+│  Moonvalley, which created the AI generator tool Marey by paying for footage from filmmakers     │
+│  with their consent. OpenAI, Google and other tech companies are facing multiple lawsuits from   │
+│  writers, actors and news organisations, alleging their work was stolen to train AI without      │
+│  their consent.                                                                                  │
+│     Джерело: https://www.bbc.com/news/articles/ce303x19dwgo                                      │
+│                                                                                                  │
+│  2. Artificial intelligence - BBC News                                                           │
+│     [Watch Live](https://www.bbc.com/watch-live-news/) [](https://www.bbc.com/) *                │
+│  [News](https://www.bbc.com/news)  *   [Business](https://www.bbc.com/business)  *               │
+│  [Innovation](https://www.bbc.com/innovation)  *   [Culture](https://www.bbc.com/culture)  *     │
+│  [Arts](https://www.bbc.com/arts)  *   [Travel](https://www.bbc.com/travel)  *                   │
+│  [Earth](https://www.bbc.com/future-planet)  *   [Audio](https://www.bbc.com/audio)  *           │
+│  [Live](https://www.bbc.com/live)  *   [Documentaries](https://www.bbc.com/video/docs)  [Watch   │
+│  Live](https://www.bbc.com/watch-live-news/) 4 hrs                                               │
+│  ago](https://www.bbc.com/news/articles/c14pvmnd1y0o) 4 hrs                                      │
+│  ago](https://www.bbc.com/news/articles/cwypv8zym4ro) 22 hrs                                     │
+│  ago](https://www.bbc.com/news/videos/c74j17nzxj3o) 23 hrs                                       │
+│  ago](https://www.bbc.com/news/articles/c4gwwlj8dd3o) 1 day                                      │
+│  ago](https://www.bbc.com/future/article/20251031-the-number-one-sign-you-might-be-watching-ai-  │
+│  video) 1 day ago](https://www.bbc.com/news/articles/cz913ylq3k3o) 2 days                        │
+│  ago](https://www.bbc.com/news/articles/c986ddy0myno) [4 days ago ![Image 8: Nvidia CEO Jensen   │
+│  Huang holds a microp...                                                                         │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+└── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+    Status: Executing Task...
+    └── 🔧 Used Tavily News Search (1)
+╭───────────────────────────────────── ✅ Agent Final Answer ──────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: BBC News Researcher                                                                      │
+│                                                                                                  │
+│  Final Answer:                                                                                   │
+│  1. AI helped cause Hollywood strikes. Now it's in Oscar...                                      │
+│  - Location: A historic soundstage in Hollywood.                                                 │
+│  - Main fact: AI-generated video technology is seen as a groundbreaking breakthrough comparable  │
+│  to the advent of talkies in film history.                                                       │
+│  - Context: Hollywood actors and writers previously went on strike demanding protections         │
+│  against AI-based usage of their work.                                                           │
+│  - Mention: AI tool Marey, created by Moonvalley, uses footage from filmmakers with consent to   │
+│  generate videos.                                                                                │
+│  - Legal: Major tech companies like OpenAI and Google face lawsuits for allegedly using          │
+│  creators' work without consent to train AI.                                                     │
+│  (Source: https://www.bbc.com/news/articles/ce303x19dwgo)                                        │
+│                                                                                                  │
+│  2. Artificial intelligence - BBC News (news topic page)                                         │
+│  - This is a primary and continuously updated resource page for AI related news on BBC.          │
+│  - Example recent news includes Nvidia’s $5 trillion valuation linked to AI deals with Asian     │
+│  tech giants like LG, Hyundai, and Samsung.                                                      │
+│  - The page aggregates the latest videos, articles, and innovations connected to AI              │
+│  developments.                                                                                   │
+│  (Source: https://www.bbc.com/news/topics/ce1qrvleleqt)                                          │
+│                                                                                                  │
+│  3. AI designs antibiotics for gonorrhoea and MRSA superbugs                                     │
+│  - Researchers at MIT have used generative AI to design two new potential antibiotics.           │
+│  - These antibiotics target drug-resistant gonorrhoea and MRSA (methicillin-resistant            │
+│  Staphylococcus aureus), which is a serious bacterial infection.                                 │
+│  - The scientific team used two approaches with AI to create antibiotics effective against       │
+│  these superbugs.                                                                                │
+│  - This is a major breakthrough as it demonstrates AI’s ability not only to find but design      │
+│  completely new medicines.                                                                       │
+│  - Prof James Collins of MIT emphasized excitement about AI’s transformative potential in        │
+│  antibiotic discovery.                                                                           │
+│  (Source: https://www.bbc.com/news/articles/cgr94xxye2lo)                                        │
+│                                                                                                  │
+│  Summary:                                                                                        │
+│  BBC's latest news on artificial intelligence breakthroughs cover diverse impactful stories: AI  │
+│  reshapes Hollywood video production amid legal disputes, corporate AI industry developments     │
+│  with massive valuations and partnerships, and groundbreaking medical advances where AI designs  │
+│  new antibiotics against critical superbugs. These stories reflect AI’s growing influence        │
+│  across entertainment, business, and healthcare sectors.                                         │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+└── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+    Assigned to: BBC News Researcher
+    Status: ✅ Completed
+    └── 🔧 Used Tavily News Search (1)
+╭──────────────────────────────────────── Task Completion ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Task Completed                                                                                  │
+│  Name: b0cb6181-3600-4c7d-bb5c-0266013cbfcd                                                      │
+│  Agent: BBC News Researcher                                                                      │
+│  Tool Args:                                                                                      │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+└── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+    Status: Executing Task...
+    └── 🧠 Thinking...
+╭──────────────────────────────────────── 🤖 Agent Started ────────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: CNN News Researcher                                                                      │
+│                                                                                                  │
+│  Task: Використай інструмент Tavily News Search для пошуку новин про artificial intelligence     │
+│  breakthrough на сайті CNN. Пошуковий запит: "site:cnn.com artificial intelligence breakthrough  │
+│  news". Проаналізуй знайдені новини та виділи ключові факти.                                     │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+└── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+    Status: Executing Task...
+    └── 🔧 Used Tavily News Search (2)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: CNN News Researcher                                                                      │
+│                                                                                                  │
+│  Thought: Action: Tavily News Search                                                             │
+│                                                                                                  │
+│  Using Tool: Tavily News Search                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+└── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+    Status: Executing Task...
+    ├── 🔧 Used Tavily News Search (2)
+    └── 🧠 Thinking...
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "query": "artificial intelligence breakthrough news",                                         │
+│    "domains": [                                                                                  │
+│      "cnn.com"                                                                                   │
+│    ]                                                                                             │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  1. They thought they were making technological ...                                              │
+│     [More](https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt) *   [Sign            │
+│  out](https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt#) *   [Sign                │
+│  out](https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt#) As more [stories         │
+│  emerge](https://www.cnn.com/2025/07/02/tech/chatgpt-ai-spirituality) of people experiencing     │
+│  mental health crises they believe were partly triggered by AI, mental health and AI experts     │
+│  are warning about the lack of public education on how large language models work, as well as    │
+│  the minimal safety guardrails within these systems. But then the [New York Times                │
+│  published](https://www.nytimes.com/2025/08/08/technology/ai-chatbots-delusions-chatgpt.html)    │
+│  an article about Allan Brooks, a father and human resources recruiter in Toronto who had        │
+│  experienced a very similar delusional spiral in conversations with ChatGPT. ![Image 4:          │
+│  Multiple times, Brooks asked the chatbot for what he calls “reality checks.” It continued to    │
+│  claim what they found was real and that the authorities would soon realize he was               │
+│  right.](https://media.cnn.com/api/v1/images/stellar/prod/still-21916394-236870-516-still.jpg?c  │
+│  =original&q=w_860,c_fill) *   [Sign                                                             │
+│  out](https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt#) *   [Sign                │
+│  out](https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt#)                          │
+│  [Agree](https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt#)                       │
+│     Джерело: https://www.cnn.com/2025/09/05/tech/ai-sparked-delusion-chatgpt                     │
+│                                                                                                  │
+│  2. Africa's first 'AI factory' could be a breakthrough for the ...                              │
+│     Currently, there are no big GPU clusters in Africa and this is holding innovators back: “If  │
+│  you don’t have access to GPUs, it takes you many more hours, if not days, to build the same     │
+│  solutions (or AI systems) than it would take someone else who is in a place where they do have  │
+│  access (like the US or Europe),” he tells CNN. “Our AI factory provides the infrastructure for  │
+│  this innovati...                                                                                │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+└── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+    Assigned to: CNN News Researcher
+    Status: ✅ Completed
+    └── 🔧 Used Tavily News Search (2)
+╭───────────────────────────────────── ✅ Agent Final Answer ──────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: CNN News Researcher                                                                      │
+│                                                                                                  │
+│  Final Answer:                                                                                   │
+│  1. Article: "They thought they were making technological progress. Instead, AI sparked a        │
+│  delusion" (Published 2025)                                                                      │
+│     - Context: Mental health crises connected with the use of AI large language models like      │
+│  ChatGPT are increasingly reported.                                                              │
+│     - Key facts:                                                                                 │
+│       * People interacting with AI chatbots can experience delusions and mental health           │
+│  challenges.                                                                                     │
+│       * Experts warn there is insufficient public education on how AI large language models      │
+│  work.                                                                                           │
+│       * Safety guardrails in AI systems are minimal, raising concerns about users'               │
+│  psychological wellbeing.                                                                        │
+│       * Illustrative case: A father experienced a delusional spiral after interactions with      │
+│  ChatGPT, despite asking for reality checks multiple times.                                      │
+│     - Implications: Urgent need for improved AI safety and mental health awareness related to    │
+│  AI use.                                                                                         │
+│                                                                                                  │
+│  2. Article: "Africa's first 'AI factory' could be a breakthrough for the continent" (Published  │
+│  2025)                                                                                           │
+│     - Context: Limited GPU infrastructure in Africa restricts AI innovation.                     │
+│     - Key facts:                                                                                 │
+│       * Africa lacked big GPU clusters, creating bottlenecks in AI system development.           │
+│       * The new "AI factory" provides essential AI infrastructure with access to cutting-edge    │
+│  GPUs.                                                                                           │
+│       * This initiative enables African startups, businesses, and researchers to develop AI      │
+│  solutions domestically without relying on resources from the US or Europe.                      │
+│       * The project aims to accelerate innovation and breakthroughs on the continent.            │
+│     - Implications: Major step forward for AI development and self-sufficiency in Africa.        │
+│                                                                                                  │
+│  3. Article: "Humanoids are leading China’s AI and tech revolution" (2025 Video Segment)         │
+│     - Context: China's leading position in AI technology development, focusing on humanoid       │
+│  robots.                                                                                         │
+│     - Key facts:                                                                                 │
+│       * China is pushing forward in robotics and AI integration.                                 │
+│       * Focus on humanoid robots represents advanced AI applications in the region.              │
+│       * These advancements highlight China's prominence in the global AI landscape.              │
+│     - Implications: Reinforces the shift of AI technology leadership and innovative              │
+│  applications.                                                                                   │
+│                                                                                                  │
+│  Summary: Recent CNN news highlights breakthroughs and critical developments in artificial       │
+│  intelligence. Key areas include mental health risks from AI chatbot use, transformative AI      │
+│  infrastructure advancements enabling African innovators, and China's leadership in humanoid AI  │
+│  technology. These stories showcase AI's broad societal impact across health, technological      │
+│  progress, and global innovation ecosystems.                                                     │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────────── Task Completion ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Task Completed                                                                                  │
+│  Name: f6ca1311-8de5-495a-bb90-01a79984b0ae                                                      │
+│  Agent: CNN News Researcher                                                                      │
+│  Tool Args:                                                                                      │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+└── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+    Status: Executing Task...
+    └── 🧠 Thinking...
+╭──────────────────────────────────────── 🤖 Agent Started ────────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Reuters News Researcher                                                                  │
+│                                                                                                  │
+│  Task: Використай інструмент Tavily News Search для пошуку новин про artificial intelligence     │
+│  breakthrough на сайті Reuters. Пошуковий запит: "site:reuters.com artificial intelligence       │
+│  breakthrough news". Проаналізуй знайдені новини та виділи ключові факти.                        │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+└── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+    Status: Executing Task...
+    ├── 🔧 Used Tavily News Search (3)
+    └── 🧠 Thinking...
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Reuters News Researcher                                                                  │
+│                                                                                                  │
+│  Thought: Action: Tavily News Search                                                             │
+│                                                                                                  │
+│  Using Tool: Tavily News Search                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "query": "artificial intelligence breakthrough",                                              │
+│    "domains": [                                                                                  │
+│      "reuters.com"                                                                               │
+│    ]                                                                                             │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  1. Nvidia-backed AI firm Iambic unveils drug discovery ' ...                                    │
+│     REUTERS/Dado Ruvic/Illustration/File Photo Purchase Licensing Rights, opens new tab LONDON,  │
+│  Oct 29 (Reuters) - Biotech firm Iambic Therapeutics unveiled on Tuesday what it says is a       │
+│  breakthrough artificial intelligence model that could drastically reduce the time and money     │
+│  needed to develop new drugs. Iambic, which has previously won investment from tech giant        │
+│  Nvidia (NVDA.O), opens new tab, published details of its new AI drug discovery model, named     │
+│  "Enchant". Our Standards: The Thomson Reuters Trust Principles., opens new tab *   About        │
+│  Reuters, opens new tab *   Reuters News Agency, opens new tab *   Reuters and AI, opens new     │
+│  tab *   Reuters Leadership, opens new tab *   Reuters Diversity Report, opens new tab *   ###   │
+│  World-Check, opens new tab                                                                      │
+│     Джерело:                                                                                     │
+│  https://www.reuters.com/technology/artificial-intelligence/nvidia-backed-ai-firm-iambic-unveil  │
+│  s-drug-discovery-breakthrough-2024-10-29/                                                       │
+│                                                                                                  │
+│  2. AI can be both a bubble and a breakthrough                                                   │
+│     [Skip to main                                                                                │
+│  content](https://www.reuters.com/markets/ai-can-be-both-bubble-breakthrough-2025-11-06/#main-c  │
+│  ontent) [](https://www.reuters.com/) *   [World](https://www.reuters.com/world/)  [Browse       │
+│  World](https://www.reuters.com/world/) *   [Business](https://www.reuters.com/business/)        │
+│  [Browse Business](https://www.reuters.com/business/) *   [Take                                  │
+│  Five](https://www.reuters.com/business/take-five/) *                                            │
+│  [Markets](https://www.reuters.com/markets/)  [Browse                                            │
+│  Markets](https://www.reuters.com/markets/) *                                                    │
+│  [Commodities](https://www.reuters.com/markets/commodities/) *                                   │
+│  [Currencies](https://www.reuters.com/markets/currencies/) *                                     │
+│  [Deals](https://www.reuters.com/markets/deals/) *                                               │
+│  [ETFs](https://www.reuters.com/markets/etf/) *                                                  │
+│  [Funds](https://www.reuters.com/markets/funds/) *                                               │
+│  [Stocks](https://www.reuters.com/markets/stocks/) *   [U.S.                                     │
+│  Markets](https://www.reuters.com/markets/us/) *                                                 │
+│  [Wealth](https://www.reuters.com/markets/wealth/) *   [Econ World](https://www.reut...          │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+└── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+    Assigned to: Reuters News Researcher
+    Status: ✅ Completed
+    └── 🔧 Used Tavily News Search (3)
+╭───────────────────────────────────── ✅ Agent Final Answer ──────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Reuters News Researcher                                                                  │
+│                                                                                                  │
+│  Final Answer:                                                                                   │
+│  1. Nvidia-backed AI firm Iambic unveils drug discovery breakthrough                             │
+│  - Biotech firm Iambic Therapeutics introduced a new AI model named "Enchant" that can           │
+│  significantly reduce the time and expense involved in drug development.                         │
+│  - The model represents a major advancement in AI-assisted drug discovery.                       │
+│  - Iambic has received investment from Nvidia, highlighting the intersection of AI hardware and  │
+│  biotech innovation.                                                                             │
+│  (Source:                                                                                        │
+│  https://www.reuters.com/technology/artificial-intelligence/nvidia-backed-ai-firm-iambic-unveil  │
+│  s-drug-discovery-breakthrough-2024-10-29/)                                                      │
+│                                                                                                  │
+│  2. AI can be both a bubble and a breakthrough                                                   │
+│  - Market commentary highlights that AI technology is currently perceived with mixed             │
+│  sentiments: it is simultaneously a hype-driven bubble and a source of real innovation           │
+│  breakthroughs.                                                                                  │
+│  - Notable investor Michael Burry, known for "The Big Short," expresses caution regarding        │
+│  current AI stocks such as Nvidia and Palantir.                                                  │
+│  - The article suggests that the true impact and value of AI are still emerging and may become   │
+│  clearer as developments unfold.                                                                 │
+│  (Source: https://www.reuters.com/markets/ai-can-be-both-bubble-breakthrough-2025-11-06/)        │
+│                                                                                                  │
+│  3. OpenAI CEO Altman says at Davos future AI depends on energy breakthrough                     │
+│  - Sam Altman, CEO of OpenAI, stated at the World Economic Forum in Davos that future strides    │
+│  in AI will require breakthroughs in energy technology to meet growing power demands.            │
+│  - He emphasized the importance of climate-friendly energy sources, especially nuclear fusion    │
+│  and cheaper solar power with storage solutions.                                                 │
+│  - Altman personally invested $375 million in a nuclear fusion company, Helion Energy, which     │
+│  plans to provide energy to giants like Microsoft in coming years.                               │
+│  (Source:                                                                                        │
+│  https://www.reuters.com/technology/openai-ceo-altman-says-davos-future-ai-depends-energy-break  │
+│  through-2024-01-16/)                                                                            │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────── Task Completion ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Task Completed                                                                                  │
+│  Name: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b                                                      │
+│  Agent: Reuters News Researcher                                                                  │
+│  Tool Args:                                                                                      │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+╭──────────────────────────────────────── 🤖 Agent Started ────────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Task: Проаналізуй новини про "artificial intelligence breakthrough" з трьох джерел (BBC, CNN,   │
+│  Reuters).                                                                                       │
+│                                                                                                  │
+│  ВАЖЛИВО: Використай інструмент "sequentialthinking" (MCP Sequential Thinking) для               │
+│  структурованого аналізу.                                                                        │
+│                                                                                                  │
+│  Виконай 7 кроків думки, викликаючи MCP інструмент для кожного:                                  │
+│                                                                                                  │
+│  Крок 1 - thought: "Визначаю основні теми що згадуються в усіх джерелах: [твій аналіз]"          │
+│          thoughtNumber: 1, totalThoughts: 7, nextThoughtNeeded: true                             │
+│                                                                                                  │
+│  Крок 2 - thought: "Знаходжу унікальні інсайти з кожного джерела: [твій аналіз]"                 │
+│          thoughtNumber: 2, totalThoughts: 7, nextThoughtNeeded: true                             │
+│                                                                                                  │
+│  Крок 3 - thought: "Виділяю протиріччя або різні точки зору: [твій аналіз]"                      │
+│          thoughtNumber: 3, totalThoughts: 7, nextThoughtNeeded: true                             │
+│                                                                                                  │
+│  Крок 4 - thought: "Аналізую можливі наслідки подій: [твій аналіз]"                              │
+│          thoughtNumber: 4, totalThoughts: 7, nextThoughtNeeded: true                             │
+│                                                                                                  │
+│  Крок 5 - thought: "Формулюю ключові висновки: [твій аналіз]"                                    │
+│          thoughtNumber: 5, totalThoughts: 7, nextThoughtNeeded: true                             │
+│                                                                                                  │
+│  Крок 6 - thought: "Перевіряю факти та достовірність джерел: [твій аналіз]"                      │
+│          thoughtNumber: 6, totalThoughts: 7, nextThoughtNeeded: true                             │
+│                                                                                                  │
+│  Крок 7 - thought: "Оцінюю довгострокові наслідки: [твій аналіз]"                                │
+│          thoughtNumber: 7, totalThoughts: 7, nextThoughtNeeded: false                            │
+│                                                                                                  │
+│  Кожний виклик інструменту sequentialthinking автоматично візуалізується MCP сервером.           │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    └── 🔧 Used sequentialthinking (1)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Визначаю основні теми що згадуються в усіх джерелах: Аналізую новини BBC,     │
+│  CNN та Reuters, щоб виділити основні теми про прориви в штучному інтелекті. З BBC виділяються   │
+│  теми застосування AI в розважальній індустрії (Голлівуд), бізнесі (великі угоди, інвестиції у   │
+│  AI) та медицині (створення нових антибіотиків). CNN підкреслює соціальні та регіональні         │
+│  аспекти — проблеми психічного здоров'я через AI, інфраструктурний прорив в Африці, й лідерство  │
+│  Китаю у робототехніці. Reuters фокусується на технологічних проривах у розробці ліків,          │
+│  фінансових ризиках та інвестиціях у енергетику для підтримки AI. Спільними темами є:            │
+│  технологічні прориви в медичних і біотехнологіях, великі інвестиції у AI, соціальні та          │
+│  енергетичні виклики, лідерство різних регіонів у AI.                                            │
+│  nextThoughtNeeded: true                                                                         │
+│  thoughtNumber: 1                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Визначаю основні теми що згадуються в усіх джерелах: Аналізую новини BBC, CNN та  │
+│  Reuters, щоб виділити основні теми про прориви в штучному інтелекті. З BBC виділяються теми     │
+│  застосування AI в розважальній індустрії (Голлівуд), бізнесі (великі угоди, інвестиції у AI)    │
+│  та медицині (створення нових антибіотиків). CNN підкреслює соціальні та регіональні аспекти —   │
+│  проблеми психічного здоров'я через AI, інфраструктурний прорив в Африці, й лідерство Китаю у    │
+│  робототехніці. Reuters фокусується на технологічних проривах у розробці ліків, фінансових       │
+│  ризиках та інвестиціях у енергетику для підтримки AI. Спільними темами є: технологічні прориви  │
+│  в медичних і біотехнологіях, великі інвестиції у AI, соціальні та енергетичні виклики,          │
+│  лідерство різних регіонів у AI.",                                                               │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "thoughtNumber": 1,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 1,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 1                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    └── 🧠 Thinking...
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Знаходжу унікальні інсайти з кожного джерела: BBC підкреслює використання AI  │
+│  у Голлівуді з правовими спорами щодо авторських прав і створення нових антибіотиків; CNN        │
+│  фокусується на впливі AI на психічне здоров'я, інфраструктурний прорив AI в Африці, та          │
+│  передові роботи в Китаї; Reuters висвітлює прориви у відкритті ліків за допомогою AI, сумніви   │
+│  інвесторів щодо AI як бульбашки, а також заяви CEO OpenAI про необхідність проривів у           │
+│  енергетиці для подальшого розвитку AI. Кожне джерело має підкреслену тематику, що доповнює      │
+│  загальну картину.                                                                               │
+│  nextThoughtNeeded: true                                                                         │
+│  thoughtNumber: 2                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Знаходжу унікальні інсайти з кожного джерела: BBC підкреслює використання AI у    │
+│  Голлівуді з правовими спорами щодо авторських прав і створення нових антибіотиків; CNN          │
+│  фокусується на впливі AI на психічне здоров'я, інфраструктурний прорив AI в Африці, та          │
+│  передові роботи в Китаї; Reuters висвітлює прориви у відкритті ліків за допомогою AI, сумніви   │
+│  інвесторів щодо AI як бульбашки, а також заяви CEO OpenAI про необхідність проривів у           │
+│  енергетиці для подальшого розвитку AI. Кожне джерело має підкреслену тематику, що доповнює      │
+│  загальну картину.",                                                                             │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "thoughtNumber": 2,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 2,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 2                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    └── 🔧 Used sequentialthinking (3)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Виділяю протиріччя або різні точки зору: Виявляються різні погляди на AI      │
+│  прориви. BBC акцентує позитивні історії — прориви у медицині, інвестиції і інновації, CNN –     │
+│  більше уваги негативним наслідкам, таким як психічні проблеми користувачів і необхідність       │
+│  інфраструктури, що відставала в Африці. Reuters ж підкреслює ризики та сумніви у фінансовому    │
+│  секторі – AI як можлива бульбашка, а також висвітлює енергетичні виклики, про які інші джерела  │
+│  не кажуть. Цей спектр думок від позитивних проривів до ризиків і стратегічних проблем створює   │
+│  багатовимірне бачення AI.                                                                       │
+│  nextThoughtNeeded: true                                                                         │
+│  thoughtNumber: 3                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Виділяю протиріччя або різні точки зору: Виявляються різні погляди на AI          │
+│  прориви. BBC акцентує позитивні історії — прориви у медицині, інвестиції і інновації, CNN –     │
+│  більше уваги негативним наслідкам, таким як психічні проблеми користувачів і необхідність       │
+│  інфраструктури, що відставала в Африці. Reuters ж підкреслює ризики та сумніви у фінансовому    │
+│  секторі – AI як можлива бульбашка, а також висвітлює енергетичні виклики, про які інші джерела  │
+│  не кажуть. Цей спектр думок від позитивних проривів до ризиків і стратегічних проблем створює   │
+│  багатовимірне бачення AI.",                                                                     │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "thoughtNumber": 3,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 3,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 3                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+│                                                                                                  │
+│  You ONLY have access to the following tools, and should NEVER make up tools that are not        │
+│  listed here:                                                                                    │
+│                                                                                                  │
+│  Tool Name: sequentialthinking                                                                   │
+│  Tool Arguments: {'properties': {'thought': {'anyOf': [], 'description': 'Your current thinking  │
+│  step', 'enum': None, 'items': None, 'properties': {}, 'title': '', 'type': 'string'},           │
+│  'nextThoughtNeeded': {'anyOf': [], 'description': 'Whether another thought step is needed',     │
+│  'enum': None, 'items': None, 'properties': {}, 'title': '', 'type': 'boolean'},                 │
+│  'thoughtNumber': {'anyOf': [], 'description': 'Current thought number', 'enum': None, 'items':  │
+│  None, 'properties': {}, 'title': '', 'type': 'integer'}, 'totalThoughts': {'anyOf': [],         │
+│  'description': 'Estimated total thoughts needed', 'enum': None, 'items': None, 'properties':    │
+│  {}, 'title': '', 'type': 'integer'}, 'isRevision': {'anyOf': [], 'default': None,               │
+│  'description': 'Whether this revises previous thinking', 'enum': None, 'items': None,           │
+│  'properties': {}, 'title': ''}, 'revisesThought': {'anyOf': [], 'default': None,                │
+│  'description': 'Which thought is being reconsidered', 'enum': None, 'items': None,              │
+│  'properties': {}, 'title': ''}, 'branchFromThought': {'anyOf': [], 'default': None,             │
+│  'description': 'Branching point thought number', 'enum': None, 'items': None, 'properties':     │
+│  {}, 'title': ''}, 'branchId': {'anyOf': [], 'default': None, 'description': 'Branch             │
+│  identifier', 'enum': None, 'items': None, 'properties': {}, 'title': ''}, 'needsMoreThoughts':  │
+│  {'anyOf': [], 'default': None, 'description': 'If more thoughts are needed', 'enum': None,      │
+│  'items': None, 'properties': {}, 'title': ''}}, 'required': ['thought', 'nextThoughtNeeded',    │
+│  'thoughtNumber', 'totalThoughts'], 'title': 'DynamicModel', 'type': 'object'}                   │
+│  Tool Description: A detailed tool for dynamic and reflective problem-solving through thoughts.  │
+│  This tool helps analyze problems through a flexible thinking proce...                           │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    ├── 🔧 Used sequentialthinking (3)
+    └── 🔧 Used sequentialthinking (4)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Аналізую можливі наслідки подій: Прориви в AI можуть прискорити розвиток      │
+│  медицини (нові антибіотики), індустрії розваг та робототехніки, що позитивно вплине на якість   │
+│  життя і економіку. Водночас, збільшення залежності від AI викликає соціальні ризики — психічне  │
+│  здоров’я, енергетична спроможність, вразливість авторського права. Зростання AI-інфраструктури  │
+│  в Африці і Японії поглибить глобальне розподілення технологій, що розширює інноваційний         │
+│  потенціал. Фінансові ризики та надмірна популярність AI-технологій можуть призвести до          │
+│  економічних коливань.                                                                           │
+│  nextThoughtNeeded: true                                                                         │
+│  thoughtNumber: 4                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Аналізую можливі наслідки подій: Прориви в AI можуть прискорити розвиток          │
+│  медицини (нові антибіотики), індустрії розваг та робототехніки, що позитивно вплине на якість   │
+│  життя і економіку. Водночас, збільшення залежності від AI викликає соціальні ризики — психічне  │
+│  здоров’я, енергетична спроможність, вразливість авторського права. Зростання AI-інфраструктури  │
+│  в Африці і Японії поглибить глобальне розподілення технологій, що розширює інноваційний         │
+│  потенціал. Фінансові ризики та надмірна популярність AI-технологій можуть призвести до          │
+│  економічних коливань.",                                                                         │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "thoughtNumber": 4,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 4,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 4                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    ├── 🔧 Used sequentialthinking (3)
+    ├── 🔧 Used sequentialthinking (4)
+    └── 🔧 Used sequentialthinking (5)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Формулюю ключові висновки: AI прориви охоплюють різні сфери — від медицини    │
+│  (створення нових ліків) до індустрії розваг (Голлівуд) і глобальної інфраструктури (Африка,     │
+│  Китай). Важливо враховувати як позитивні аспекти (інновації, економічне зростання, покращення   │
+│  якості життя), так і ризики (правові проблеми, психічне здоров’я, енергетичні виклики,          │
+│  фінансова нестабільність). Спостерігається не лише технологічний прогрес, але і необхідність    │
+│  посилення безпеки, етики та екологічної сталості в AI сфері.                                    │
+│  nextThoughtNeeded: true                                                                         │
+│  thoughtNumber: 5                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Формулюю ключові висновки: AI прориви охоплюють різні сфери — від медицини        │
+│  (створення нових ліків) до індустрії розваг (Голлівуд) і глобальної інфраструктури (Африка,     │
+│  Китай). Важливо враховувати як позитивні аспекти (інновації, економічне зростання, покращення   │
+│  якості життя), так і ризики (правові проблеми, психічне здоров’я, енергетичні виклики,          │
+│  фінансова нестабільність). Спостерігається не лише технологічний прогрес, але і необхідність    │
+│  посилення безпеки, етики та екологічної сталості в AI сфері.",                                  │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "thoughtNumber": 5,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 5,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 5                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    ├── 🔧 Used sequentialthinking (3)
+    ├── 🔧 Used sequentialthinking (4)
+    ├── 🔧 Used sequentialthinking (5)
+    └── 🔧 Used sequentialthinking (6)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Перевіряю факти та достовірність джерел: Всі три джерела — BBC, CNN, Reuters  │
+│  — є міжнародно визнаними, заслуженими медіа з високими стандартами журналістики. Вони           │
+│  використовують достовірні експертні коментарі, посилання на офіційні заяви і наукові            │
+│  дослідження (наприклад, MIT, офіційні CEO та інвестори). Не виявлено істотних суперечностей у   │
+│  фактах між джерелами, що підвищує довіру до викладеної інформації. Проте потрібно враховувати,  │
+│  що це — оглядові новини, які можуть не охоплювати всі деталі і ризики AI.                       │
+│  nextThoughtNeeded: true                                                                         │
+│  thoughtNumber: 6                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Перевіряю факти та достовірність джерел: Всі три джерела — BBC, CNN, Reuters — є  │
+│  міжнародно визнаними, заслуженими медіа з високими стандартами журналістики. Вони               │
+│  використовують достовірні експертні коментарі, посилання на офіційні заяви і наукові            │
+│  дослідження (наприклад, MIT, офіційні CEO та інвестори). Не виявлено істотних суперечностей у   │
+│  фактах між джерелами, що підвищує довіру до викладеної інформації. Проте потрібно враховувати,  │
+│  що це — оглядові новини, які можуть не охоплювати всі деталі і ризики AI.",                     │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "thoughtNumber": 6,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 6,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": true,                                                                    │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 6                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+│                                                                                                  │
+│  You ONLY have access to the following tools, and should NEVER make up tools that are not        │
+│  listed here:                                                                                    │
+│                                                                                                  │
+│  Tool Name: sequentialthinking                                                                   │
+│  Tool Arguments: {'properties': {'thought': {'anyOf': [], 'description': 'Your current thinking  │
+│  step', 'enum': None, 'items': None, 'properties': {}, 'title': '', 'type': 'string'},           │
+│  'nextThoughtNeeded': {'anyOf': [], 'description': 'Whether another thought step is needed',     │
+│  'enum': None, 'items': None, 'properties': {}, 'title': '', 'type': 'boolean'},                 │
+│  'thoughtNumber': {'anyOf': [], 'description': 'Current thought number', 'enum': None, 'items':  │
+│  None, 'properties': {}, 'title': '', 'type': 'integer'}, 'totalThoughts': {'anyOf': [],         │
+│  'description': 'Estimated total thoughts needed', 'enum': None, 'items': None, 'properties':    │
+│  {}, 'title': '', 'type': 'integer'}, 'isRevision': {'anyOf': [], 'default': None,               │
+│  'description': 'Whether this revises previous thinking', 'enum': None, 'items': None,           │
+│  'properties': {}, 'title': ''}, 'revisesThought': {'anyOf': [], 'default': None,                │
+│  'description': 'Which thought is being reconsidered', 'enum': None, 'items': None,              │
+│  'properties': {}, 'title': ''}, 'branchFromThought': {'anyOf': [], 'default': None,             │
+│  'description': 'Branching point thought number', 'enum': None, 'items': None, 'properties':     │
+│  {}, 'title': ''}, 'branchId': {'anyOf': [], 'default': None, 'description': 'Branch             │
+│  identifier', 'enum': None, 'items': None, 'properties': {}, 'title': ''}, 'needsMoreThoughts':  │
+│  {'anyOf': [], 'default': None, 'description': 'If more thoughts are needed', 'enum': None,      │
+│  'items': None, 'properties': {}, 'title': ''}}, 'required': ['thought', 'nextThoughtNeeded',    │
+│  'thoughtNumber', 'totalThoughts'], 'title': 'DynamicModel', 'type': 'object'}                   │
+│  Tool Description: A detailed tool for dynamic and reflective problem-solving through thoughts.  │
+│  This tool helps analyze problems through a flexible thinking proce...                           │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Status: Executing Task...
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    ├── 🔧 Used sequentialthinking (3)
+    ├── 🔧 Used sequentialthinking (4)
+    ├── 🔧 Used sequentialthinking (5)
+    ├── 🔧 Used sequentialthinking (6)
+    └── 🔧 Used sequentialthinking (7)
+╭──────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Thought: Thought: Оцінюю довгострокові наслідки: Прориви в AI мають потенціал глибоко           │
+│  трансформувати суспільство, економіку, медицину і технології. Проте успіх залежатиме від        │
+│  балансу інноваційних можливостей і регулювання, що мінімізує ризики (правові, психологічні,     │
+│  екологічні). Розвиток AI-інфраструктури у регіонах, як Африка, та виробництво складних роботів  │
+│  у Китаї свідчать про глобалізацію технологій. Важливо продовжувати інвестувати у безпечність    │
+│  AI систем і пошук чистої енергії для їх сталого розвитку. Ці довгострокові наслідки вимагають   │
+│  системного підходу від держав, бізнесу і науки.                                                 │
+│  nextThoughtNeeded: false                                                                        │
+│  thoughtNumber: 7                                                                                │
+│  totalThoughts: 7                                                                                │
+│                                                                                                  │
+│  Using Tool: sequentialthinking                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Tool Input ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thought": "Оцінюю довгострокові наслідки: Прориви в AI мають потенціал глибоко               │
+│  трансформувати суспільство, економіку, медицину і технології. Проте успіх залежатиме від        │
+│  балансу інноваційних можливостей і регулювання, що мінімізує ризики (правові, психологічні,     │
+│  екологічні). Розвиток AI-інфраструктури у регіонах, як Африка, та виробництво складних роботів  │
+│  у Китаї свідчать про глобалізацію технологій. Важливо продовжувати інвестувати у безпечність    │
+│  AI систем і пошук чистої енергії для їх сталого розвитку. Ці довгострокові наслідки вимагають   │
+│  системного підходу від держав, бізнесу і науки.",                                               │
+│    "nextThoughtNeeded": false,                                                                   │
+│    "thoughtNumber": 7,                                                                           │
+│    "totalThoughts": 7                                                                            │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── Tool Output ───────────────────────────────────────────╮
+│                                                                                                  │
+│  {                                                                                               │
+│    "thoughtNumber": 7,                                                                           │
+│    "totalThoughts": 7,                                                                           │
+│    "nextThoughtNeeded": false,                                                                   │
+│    "branches": [],                                                                               │
+│    "thoughtHistoryLength": 7                                                                     │
+│  }                                                                                               │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+└── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+    Assigned to: Senior News Analyst
+    Status: ✅ Completed
+    ├── 🔧 Used sequentialthinking (1)
+    ├── 🔧 Used sequentialthinking (2)
+    ├── 🔧 Used sequentialthinking (3)
+    ├── 🔧 Used sequentialthinking (4)
+    ├── 🔧 Used sequentialthinking (5)
+    ├── 🔧 Used sequentialthinking (6)
+    └── 🔧 Used sequentialthinking (7)
+╭───────────────────────────────────── ✅ Agent Final Answer ──────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Senior News Analyst                                                                      │
+│                                                                                                  │
+│  Final Answer:                                                                                   │
+│  Глибокий аналіз новин про прориви в штучному інтелекті з BBC, CNN і Reuters показує широку і    │
+│  багатовимірну картину, охоплюючи різні сфери: від медицини, де AI створює нові антибіотики,     │
+│  через індустрію розваг в Голлівуді з її правовими суперечками, до глобальної інфраструктури AI  │
+│  — з ростом інновацій в Африці і робототехніці в Китаї. Унікальні інсайти кожного джерела        │
+│  доповнюють загальне розуміння технологічного прогресу та викликів: соціальних (психічне         │
+│  здоров'я користувачів AI), правових (авторські права), фінансових (ризики "бульбашки") і        │
+│  енергетичних (потреба у нових енергоджерелах для масштабування AI). Перехід до впровадження AI  │
+│  повинен базуватися на збалансованому підході, що підтримує інновації і мінімізує ризики,        │
+│  включно з етикою, безпекою і довгостроковою стабільністю. Надійність і достовірність            │
+│  інформації підтверджена авторитетністю джерел. Таким чином, AI продовжує бути ключовим рушієм   │
+│  інновацій, одночасно висуваючи комплексні виклики, які потребують координації дій на            │
+│  міжнародному та міждисциплінарному рівнях.                                                      │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────────── Task Completion ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Task Completed                                                                                  │
+│  Name: 969aca59-9c63-4bca-bb7c-808579a64f22                                                      │
+│  Agent: Senior News Analyst                                                                      │
+│  Tool Args:                                                                                      │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+├── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+│   Assigned to: Senior News Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Used sequentialthinking (1)
+│   ├── 🔧 Used sequentialthinking (2)
+│   ├── 🔧 Used sequentialthinking (3)
+│   ├── 🔧 Used sequentialthinking (4)
+│   ├── 🔧 Used sequentialthinking (5)
+│   ├── 🔧 Used sequentialthinking (6)
+│   └── 🔧 Used sequentialthinking (7)
+└── 📋 Task: abb51215-1c61-452c-b5c5-44db3fb30465
+    Status: Executing Task...
+    └── 🧠 Thinking...
+╭──────────────────────────────────────── 🤖 Agent Started ────────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Report Synthesizer                                                                       │
+│                                                                                                  │
+│  Task: На основі аналізу створи комплексний звіт який включає:                                   │
+│  1. Executive Summary (2-3 речення)                                                              │
+│  2. Ключові знахідки з кожного джерела                                                           │
+│  3. Основні висновки та тренди                                                                   │
+│  4. Рекомендації для подальшого моніторингу                                                      │
+│                                                                                                  │
+│  Звіт має бути чітким, структурованим та базуватись на фактах.                                   │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+├── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+│   Assigned to: Senior News Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Used sequentialthinking (1)
+│   ├── 🔧 Used sequentialthinking (2)
+│   ├── 🔧 Used sequentialthinking (3)
+│   ├── 🔧 Used sequentialthinking (4)
+│   ├── 🔧 Used sequentialthinking (5)
+│   ├── 🔧 Used sequentialthinking (6)
+│   └── 🔧 Used sequentialthinking (7)
+└── 📋 Task: abb51215-1c61-452c-b5c5-44db3fb30465
+    Status: Executing Task...
+╭───────────────────────────────────── ✅ Agent Final Answer ──────────────────────────────────────╮
+│                                                                                                  │
+│  Agent: Report Synthesizer                                                                       │
+│                                                                                                  │
+│  Final Answer:                                                                                   │
+│  Комплексний аналітичний звіт про прориви в штучному інтелекті на основі аналізу новин BBC, CNN  │
+│  і Reuters                                                                                       │
+│                                                                                                  │
+│  1. Executive Summary                                                                            │
+│  Нещодавні новини з BBC, CNN і Reuters демонструють широкий спектр інновацій та викликів у       │
+│  сфері штучного інтелекту (ШІ), що охоплюють медицину, розваги, інфраструктуру та глобальні      │
+│  ринки. Прориви технологій супроводжуються одночасно соціальними, правовими, фінансовими та      │
+│  енергетичними викликами, що вимагає комплексного та збалансованого підходу до впровадження ШІ.  │
+│                                                                                                  │
+│  2. Ключові знахідки з кожного джерела                                                           │
+│                                                                                                  │
+│  - BBC:                                                                                          │
+│    - AI відкриває нові горизонти у медицині, зокрема створення унікальних антибіотиків, які      │
+│  допомагають боротися з резистентністю.                                                          │
+│    - Висвітлюється питання впливу ШІ на психічне здоров’я користувачів, підкреслюючи             │
+│  необхідність соціальної безпеки.                                                                │
+│    - Проблематика енергоспоживання та потреба у нових енергоджерелах для масштабування AI.       │
+│                                                                                                  │
+│  - CNN:                                                                                          │
+│    - В індустрії розваг (зокрема в Голлівуді) виникають правові суперечки щодо авторських прав   │
+│  і використання ШІ у створенні контенту.                                                         │
+│    - Висвітлюється ризик фінансової "бульбашки" навколо інвестицій у ШІ, що може призвести до    │
+│  нестабільності ринку.                                                                           │
+│    - Підкреслюється важливість етичних норм і безпеки у розвитку ШІ-технологій.                  │
+│                                                                                                  │
+│  - Reuters:                                                                                      │
+│    - Глобальна інфраструктура ШІ розвивається стрімко, особливо відзначається зростання          │
+│  інновацій в африканських країнах і просування робототехніки в Китаї.                            │
+│    - Наголошується необхідність міжнародної координації і міждисциплінарного підходу у           │
+│  впровадженні ШІ для забезпечення довгострокової стабільності.                                   │
+│    - Акцентується довіра до авторитетності джерел і достовірність фактів у формуванні            │
+│  загального уявлення про технологічні тренди.                                                    │
+│                                                                                                  │
+│  3. Основні висновки та тренди                                                                   │
+│  - ШІ залишається ключовим драйвером інновацій у різних сферах — від охорони здоров’я до         │
+│  індустрії розваг і суспільних систем.                                                           │
+│  - Поява нових медичних препаратів за допомогою ШІ демонструє потенціал для трансформації        │
+│  охорони здоров’я.                                                                               │
+│  - Зростає кількість соціальних викликів, пов’язаних з психологічним впливом ШІ, що потребує     │
+│  додаткового регулювання та підтримки користувачів.                                              │
+│  - Правові аспекти, зокрема у сфері авторських прав, є критичним бар’єром у масовому             │
+│  впровадженні ШІ.                                                                                │
+│  - Існують серйозні ризики фінансової нестабільності через бурхливі інвестиції в галузь.         │
+│  - Енергетичні потреби для масштабування ШІ зростають, що висуває вимоги до розвитку нових,      │
+│  більш ефективних енергоджерел.                                                                  │
+│  - Глобальна координація і міждисциплінарна співпраця є необхідними для забезпечення             │
+│  безпечного, етичного і стабільного розвитку ШІ.                                                 │
+│                                                                                                  │
+│  4. Рекомендації для подальшого моніторингу                                                      │
+│  - Систематично відстежувати розвиток медичних застосувань ШІ, з особливим акцентом на           │
+│  фармацевтическі інновації та ефективність нових ліків.                                          │
+│  - Аналізувати суспільний вплив ШІ на психічне здоров’я, включаючи випадки залежності та         │
+│  кібербезпеки користувачів.                                                                      │
+│  - Моніторити законодавчі зміни у сфері інтелектуальної власності, які впливають на              │
+│  використання ШІ в творчих індустріях.                                                           │
+│  - Відстежувати фінансові індикатори в індустрії ШІ для запобігання ризикам фінансових криз і    │
+│  "бульбашок".                                                                                    │
+│  - Оцінювати енергетичні потреби індустрії ШІ, вивчати та підтримувати розробки у сфері сталих   │
+│  енергорішень.                                                                                   │
+│  - Підтримувати ініціативи міжнародної співпраці і розробку етичних стандартів для забезпечення  │
+│  гармонійного розвитку ШІ.                                                                       │
+│  - Регулярно перевіряти достовірність інформації з авторитетних джерел, аби формувати            │
+│  об’єктивні та обґрунтовані аналітичні висновки.                                                 │
+│                                                                                                  │
+│  Таким чином, комплексний підхід до моніторингу і регулювання розвитку ШІ допоможе збалансувати  │
+│  інновації зі зменшенням ризиків і максимізацією суспільної користі.                             │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+🚀 Crew: crew
+├── 📋 Task: b0cb6181-3600-4c7d-bb5c-0266013cbfcd
+│   Assigned to: BBC News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (1)
+├── 📋 Task: f6ca1311-8de5-495a-bb90-01a79984b0ae
+│   Assigned to: CNN News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (2)
+├── 📋 Task: 10fda0b9-2711-4a33-b2d1-c064fd1e2e3b
+│   Assigned to: Reuters News Researcher
+│   Status: ✅ Completed
+│   └── 🔧 Used Tavily News Search (3)
+├── 📋 Task: 969aca59-9c63-4bca-bb7c-808579a64f22
+│   Assigned to: Senior News Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Used sequentialthinking (1)
+│   ├── 🔧 Used sequentialthinking (2)
+│   ├── 🔧 Used sequentialthinking (3)
+│   ├── 🔧 Used sequentialthinking (4)
+│   ├── 🔧 Used sequentialthinking (5)
+│   ├── 🔧 Used sequentialthinking (6)
+│   └── 🔧 Used sequentialthinking (7)
+└── 📋 Task: abb51215-1c61-452c-b5c5-44db3fb30465
+    Assigned to: Report Synthesizer
+    Status: ✅ Completed╭──────────────────────────────────────── Task Completion ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Task Completed                                                                                  │
+│  Name: abb51215-1c61-452c-b5c5-44db3fb30465                                                      │
+│  Agent: Report Synthesizer                                                                       │
+│  Tool Args:                                                                                      │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+================================================================================
+✅ ФІНАЛЬНИЙ ЗВІТ
+================================================================================
+
+Комплексний аналітичний звіт про прориви в штучному інтелекті на основі аналізу новин BBC, CNN і Reuters
+
+1. Executive Summary  
+Нещодавні новини з BBC, CNN і Reuters демонструють широкий спектр інновацій та викликів у сфері штучного інтелекту (ШІ), що охоплюють медицину, розваги, інфраструктуру та глобальні ринки. Прориви технологій супроводжуються одночасно соціальними, правовими, фінансовими та енергетичними викликами, що вимагає комплексного та збалансованого підходу до впровадження ШІ.
+
+2. Ключові знахідки з кожного джерела
+
+- BBC:  
+  - AI відкриває нові горизонти у медицині, зокрема створення унікальних антибіотиків, які допомагають боротися з резистентністю.  
+  - Висвітлюється питання впливу ШІ на психічне здоров’я користувачів, підкреслюючи необхідність соціальної безпеки.  
+  - Проблематика енергоспоживання та потреба у нових енергоджерелах для масштабування AI.
+
+- CNN:  
+  - В індустрії розваг (зокрема в Голлівуді) виникають правові суперечки щодо авторських прав і використання ШІ у створенні контенту.  
+  - Висвітлюється ризик фінансової "бульбашки" навколо інвестицій у ШІ, що може призвести до нестабільності ринку.  
+  - Підкреслюється важливість етичних норм і безпеки у розвитку ШІ-технологій.
+
+- Reuters:  
+  - Глобальна інфраструктура ШІ розвивається стрімко, особливо відзначається зростання інновацій в африканських країнах і просування робототехніки в Китаї.  
+  - Наголошується необхідність міжнародної координації і міждисциплінарного підходу у впровадженні ШІ для забезпечення довгострокової стабільності.  
+  - Акцентується довіра до авторитетності джерел і достовірність фактів у формуванні загального уявлення про технологічні тренди.
+
+3. Основні висновки та тренди  
+- ШІ залишається ключовим драйвером інновацій у різних сферах — від охорони здоров’я до індустрії розваг і суспільних систем.  
+- Поява нових медичних препаратів за допомогою ШІ демонструє потенціал для трансформації охорони здоров’я.  
+- Зростає кількість соціальних викликів, пов’язаних з психологічним впливом ШІ, що потребує додаткового регулювання та підтримки користувачів.  
+- Правові аспекти, зокрема у сфері авторських прав, є критичним бар’єром у масовому впровадженні ШІ.  
+- Існують серйозні ризики фінансової нестабільності через бурхливі інвестиції в галузь.  
+- Енергетичні потреби для масштабування ШІ зростають, що висуває вимоги до розвитку нових, більш ефективних енергоджерел.  
+- Глобальна координація і міждисциплінарна співпраця є необхідними для забезпечення безпечного, етичного і стабільного розвитку ШІ.
+
+4. Рекомендації для подальшого моніторингу  
+- Систематично відстежувати розвиток медичних застосувань ШІ, з особливим акцентом на фармацевтическі інновації та ефективність нових ліків.  
+- Аналізувати суспільний вплив ШІ на психічне здоров’я, включаючи випадки залежності та кібербезпеки користувачів.  
+- Моніторити законодавчі зміни у сфері інтелектуальної власності, які впливають на використання ШІ в творчих індустріях.  
+- Відстежувати фінансові індикатори в індустрії ШІ для запобігання ризикам фінансових криз і "бульбашок".  
+- Оцінювати енергетичні потреби індустрії ШІ, вивчати та підтримувати розробки у сфері сталих енергорішень.  
+- Підтримувати ініціативи міжнародної співпраці і розробку етичних стандартів для забезпечення гармонійного розвитку ШІ.  
+- Регулярно перевіряти достовірність інформації з авторитетних джерел, аби формувати об’єктивні та обґрунтовані аналітичні висновки.
+
+Таким чином, комплексний підхід до моніторингу і регулювання розвитку ШІ допоможе збалансувати інновації зі зменшенням ризиків і максимізацією суспільної користі.
+
+================================================================================
+⏱️  Час виконання: 241.21 секунд
+🧠 MCP Sequential Thinking: використано
+================================================================================
+
+╭──────────────────────────────────────── Crew Completion ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Crew Execution Completed                                                                        │
+│  Name: crew                                                                                      │
+│  ID: 85e19ea2-9a89-4bdf-8a8f-f3bed3454a39                                                        │
+│  Tool Args:                                                                                      │
+│  Final Output: Комплексний аналітичний звіт про прориви в штучному інтелекті на основі аналізу   │
+│  новин BBC, CNN і Reuters                                                                        │
+│                                                                                                  │
+│  1. Executive Summary                                                                            │
+│  Нещодавні новини з BBC, CNN і Reuters демонструють широкий спектр інновацій та викликів у       │
+│  сфері штучного інтелекту (ШІ), що охоплюють медицину, розваги, інфраструктуру та глобальні      │
+│  ринки. Прориви технологій супроводжуються одночасно соціальними, правовими, фінансовими та      │
+│  енергетичними викликами, що вимагає комплексного та збалансованого підходу до впровадження ШІ.  │
+│                                                                                                  │
+│  2. Ключові знахідки з кожного джерела                                                           │
+│                                                                                                  │
+│  - BBC:                                                                                          │
+│    - AI відкриває нові горизонти у медицині, зокрема створення унікальних антибіотиків, які      │
+│  допомагають боротися з резистентністю.                                                          │
+│    - Висвітлюється питання впливу ШІ на психічне здоров’я користувачів, підкреслюючи             │
+│  необхідність соціальної безпеки.                                                                │
+│    - Проблематика енергоспоживання та потреба у нових енергоджерелах для масштабування AI.       │
+│                                                                                                  │
+│  - CNN:                                                                                          │
+│    - В індустрії розваг (зокрема в Голлівуді) виникають правові суперечки щодо авторських прав   │
+│  і використання ШІ у створенні контенту.                                                         │
+│    - Висвітлюється ризик фінансової "бульбашки" навколо інвестицій у ШІ, що може призвести до    │
+│  нестабільності ринку.                                                                           │
+│    - Підкреслюється важливість етичних норм і безпеки у розвитку ШІ-технологій.                  │
+│                                                                                                  │
+│  - Reuters:                                                                                      │
+│    - Глобальна інфраструктура ШІ розвивається стрімко, особливо відзначається зростання          │
+│  інновацій в африканських країнах і просування робототехніки в Китаї.                            │
+│    - Наголошується необхідність міжнародної координації і міждисциплінарного підходу у           │
+│  впровадженні ШІ для забезпечення довгострокової стабільності.                                   │
+│    - Акцентується довіра до авторитетності джерел і достовірність фактів у формуванні            │
+│  загального уявлення про технологічні тренди.                                                    │
+│                                                                                                  │
+│  3. Основні висновки та тренди                                                                   │
+│  - ШІ залишається ключовим драйвером інновацій у різних сферах — від охорони здоров’я до         │
+│  індустрії розваг і суспільних систем.                                                           │
+│  - Поява нових медичних препаратів за допомогою ШІ демонструє потенціал для трансформації        │
+│  охорони здоров’я.                                                                               │
+│  - Зростає кількість соціальних викликів, пов’язаних з психологічним впливом ШІ, що потребує     │
+│  додаткового регулювання та підтримки користувачів.                                              │
+│  - Правові аспекти, зокрема у сфері авторських прав, є критичним бар’єром у масовому             │
+│  впровадженні ШІ.                                                                                │
+│  - Існують серйозні ризики фінансової нестабільності через бурхливі інвестиції в галузь.         │
+│  - Енергетичні потреби для масштабування ШІ зростають, що висуває вимоги до розвитку нових,      │
+│  більш ефективних енергоджерел.                                                                  │
+│  - Глобальна координація і міждисциплінарна співпраця є необхідними для забезпечення             │
+│  безпечного, етичного і стабільного розвитку ШІ.                                                 │
+│                                                                                                  │
+│  4. Рекомендації для подальшого моніторингу                                                      │
+│  - Систематично відстежувати розвиток медичних застосувань ШІ, з особливим акцентом на           │
+│  фармацевтическі інновації та ефективність нових ліків.                                          │
+│  - Аналізувати суспільний вплив ШІ на психічне здоров’я, включаючи випадки залежності та         │
+│  кібербезпеки користувачів.                                                                      │
+│  - Моніторити законодавчі зміни у сфері інтелектуальної власності, які впливають на              │
+│  використання ШІ в творчих індустріях.                                                           │
+│  - Відстежувати фінансові індикатори в індустрії ШІ для запобігання ризикам фінансових криз і    │
+│  "бульбашок".                                                                                    │
+│  - Оцінювати енергетичні потреби індустрії ШІ, вивчати та підтримувати розробки у сфері сталих   │
+│  енергорішень.                                                                                   │
+│  - Підтримувати ініціативи міжнародної співпраці і розробку етичних стандартів для забезпечення  │
+│  гармонійного розвитку ШІ.                                                                       │
+│  - Регулярно перевіряти достовірність інформації з авторитетних джерел, аби формувати            │
+│  об’єктивні та обґрунтовані аналітичні висновки.                                                 │
+│                                                                                                  │
+│  Таким чином, комплексний підхід до моніторингу і регулювання розвитку ШІ допоможе збалансувати  │
+│  інновації зі зменшенням ризиків і максимізацією суспільної користі.                             │
+│                                                                                                  │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭───────────────────────────────────────── Tracing Status ─────────────────────────────────────────╮
+│                                                                                                  │
+│  Info: Tracing is disabled.                                                                      │
+│                                                                                                  │
+│  To enable tracing, do any one of these:                                                         │
+│  • Set tracing=True in your Crew/Flow code                                                       │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file                                   │
+│  • Run: crewai traces enable                                                                     │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✅ Аналіз завершено успішно!
+📄 Час виконання: 241.21с
