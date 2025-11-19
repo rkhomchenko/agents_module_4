@@ -25,8 +25,8 @@ class Config:
     # OpenAI API Key (required)
     OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 
-    # Brave Search API Key (required for search)
-    BRAVE_API_KEY = os.getenv("BRAVE_API_KEY", "")
+    # Tavily Search API Key (required for search)
+    TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "")
 
     # Model settings
     DEFAULT_MODEL = os.getenv("DEFAULT_MODEL", "gpt-4o-mini")
@@ -47,16 +47,16 @@ class Config:
                 "Example: export OPENAI_API_KEY='your-api-key-here'"
             )
 
-        if not cls.BRAVE_API_KEY:
+        if not cls.TAVILY_API_KEY:
             raise ValueError(
-                "BRAVE_API_KEY not found. Please set it in .env file or environment variables.\n"
-                "Example: export BRAVE_API_KEY='your-brave-api-key-here'\n"
-                "Get your key at: https://brave.com/search/api/"
+                "TAVILY_API_KEY not found. Please set it in .env file or environment variables.\n"
+                "Example: export TAVILY_API_KEY='your-Tavily-api-key-here'\n"
+                "Get your key at: https://Tavily.com/search/api/"
             )
 
         # Set the API keys in environment for libraries to use
         os.environ["OPENAI_API_KEY"] = cls.OPENAI_API_KEY
-        os.environ["BRAVE_API_KEY"] = cls.BRAVE_API_KEY
+        os.environ["TAVILY_API_KEY"] = cls.TAVILY_API_KEY
 
         return True
 
@@ -68,7 +68,7 @@ class Config:
         print(f"  Temperature: {cls.TEMPERATURE}")
         print(f"  MCP Sequential Thinking: {'✓ Enabled' if cls.ENABLE_MCP_THINKING else '✗ Disabled'}")
         print(f"  OpenAI API Key: {'✓ Set' if cls.OPENAI_API_KEY else '✗ Not set'}")
-        print(f"  Brave Search API Key: {'✓ Set' if cls.BRAVE_API_KEY else '✗ Not set'}")
+        print(f"  Tavily Search API Key: {'✓ Set' if cls.TAVILY_API_KEY else '✗ Not set'}")
         print()
 
 

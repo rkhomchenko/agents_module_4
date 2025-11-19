@@ -23,36 +23,38 @@ Config.validate()
 print("🔌 Підготовка до підключення MCP Sequential Thinking сервера...")
 
 
-@tool("Brave News Search")
-def search_news(query: str) -> str:
+@tool("Tavily News Search")
+def search_news(query: str, domains: list[str]) -> str:
     """
-    Пошук новин через Brave Search API.
+    Пошук новин через Tavily Search API.
 
     Args:
         query: Пошуковий запит
+        domains: Список доменів для обмеження пошуку
 
     Returns:
         Результати пошуку новин
     """
     try:
-        # Brave Search API endpoint
-        url = "https://api.search.brave.com/res/v1/web/search"
+        # Tavily API endpoint
+        url = "https://api.tavily.com/search"
 
         headers = {
             "Accept": "application/json",
-            "X-Subscription-Token": Config.BRAVE_API_KEY
+            "Authorization": f"Bearer {Config.TAVILY_API_KEY}"
         }
 
-        params = {
-            "q": query,
-            "count": Config.MAX_SEARCH_RESULTS
+        data = {
+            "query": query,
+            "max_results": Config.MAX_SEARCH_RESULTS,
+            "include_domains": domains
         }
 
-        response = requests.get(url, headers=headers, params=params, timeout=10)
+        response = requests.post(url, headers=headers, json=data, timeout=10)
         response.raise_for_status()
 
         data = response.json()
-        results = data.get("web", {}).get("results", [])
+        results = data.get("results", [])
 
         if not results:
             return f"Новин не знайдено для запиту: {query}"
@@ -60,7 +62,7 @@ def search_news(query: str) -> str:
         output = []
         for i, result in enumerate(results, 1):
             output.append(f"{i}. {result.get('title', 'N/A')}")
-            output.append(f"   {result.get('description', 'N/A')}")
+            output.append(f"   {result.get('content', 'N/A')}")
             output.append(f"   Джерело: {result.get('url', 'N/A')}\n")
 
         return "\n".join(output)
@@ -198,7 +200,7 @@ def run_advanced_analysis(topic="artificial intelligence"):
 
             # Створюємо задачі для паралельного пошуку
             bbc_task = Task(
-                description=f'Використай інструмент Brave News Search для пошуку новин про {topic} на сайті BBC. '
+                description=f'Використай інструмент Tavily News Search для пошуку новин про {topic} на сайті BBC. '
                            f'Пошуковий запит: "site:bbc.com {topic} news". '
                            f'Проаналізуй знайдені новини та виділи ключові факти.',
                 agent=bbc_agent,
@@ -206,7 +208,7 @@ def run_advanced_analysis(topic="artificial intelligence"):
             )
 
             cnn_task = Task(
-                description=f'Використай інструмент Brave News Search для пошуку новин про {topic} на сайті CNN. '
+                description=f'Використай інструмент Tavily News Search для пошуку новин про {topic} на сайті CNN. '
                            f'Пошуковий запит: "site:cnn.com {topic} news". '
                            f'Проаналізуй знайдені новини та виділи ключові факти.',
                 agent=cnn_agent,
@@ -214,7 +216,7 @@ def run_advanced_analysis(topic="artificial intelligence"):
             )
 
             reuters_task = Task(
-                description=f'Використай інструмент Brave News Search для пошуку новин про {topic} на сайті Reuters. '
+                description=f'Використай інструмент Tavily News Search для пошуку новин про {topic} на сайті Reuters. '
                            f'Пошуковий запит: "site:reuters.com {topic} news". '
                            f'Проаналізуй знайдені новини та виділи ключові факти.',
                 agent=reuters_agent,
@@ -226,22 +228,28 @@ def run_advanced_analysis(topic="artificial intelligence"):
 
 ВАЖЛИВО: Використай інструмент "sequentialthinking" (MCP Sequential Thinking) для структурованого аналізу.
 
-Виконай 5 кроків думки, викликаючи MCP інструмент для кожного:
+Виконай 7 кроків думки, викликаючи MCP інструмент для кожного:
 
 Крок 1 - thought: "Визначаю основні теми що згадуються в усіх джерелах: [твій аналіз]"
-        thoughtNumber: 1, totalThoughts: 5, nextThoughtNeeded: true
+        thoughtNumber: 1, totalThoughts: 7, nextThoughtNeeded: true
 
 Крок 2 - thought: "Знаходжу унікальні інсайти з кожного джерела: [твій аналіз]"
-        thoughtNumber: 2, totalThoughts: 5, nextThoughtNeeded: true
+        thoughtNumber: 2, totalThoughts: 7, nextThoughtNeeded: true
 
 Крок 3 - thought: "Виділяю протиріччя або різні точки зору: [твій аналіз]"
-        thoughtNumber: 3, totalThoughts: 5, nextThoughtNeeded: true
+        thoughtNumber: 3, totalThoughts: 7, nextThoughtNeeded: true
 
 Крок 4 - thought: "Аналізую можливі наслідки подій: [твій аналіз]"
-        thoughtNumber: 4, totalThoughts: 5, nextThoughtNeeded: true
+        thoughtNumber: 4, totalThoughts: 7, nextThoughtNeeded: true
 
 Крок 5 - thought: "Формулюю ключові висновки: [твій аналіз]"
-        thoughtNumber: 5, totalThoughts: 5, nextThoughtNeeded: false
+        thoughtNumber: 5, totalThoughts: 7, nextThoughtNeeded: true
+
+Крок 6 - thought: "Перевіряю факти та достовірність джерел: [твій аналіз]"
+        thoughtNumber: 6, totalThoughts: 7, nextThoughtNeeded: true
+
+Крок 7 - thought: "Оцінюю довгострокові наслідки: [твій аналіз]"
+        thoughtNumber: 7, totalThoughts: 7, nextThoughtNeeded: false
 
 Кожний виклик інструменту sequentialthinking автоматично візуалізується MCP сервером.
 '''
